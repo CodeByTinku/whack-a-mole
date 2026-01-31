@@ -19,6 +19,9 @@ A classic **Whack-a-Mole** arcade game built with vanilla JavaScript, HTML, and 
 - **📱 Responsive Design**: Clean and centered game board layout
 
 ---
+## Demo
+Play the game live here 👉 [Whack-a-Mole Demo](https://whack-a-mole-omega-eight.vercel.app/)
+
 
 ## 🎮 Game Rules
 
